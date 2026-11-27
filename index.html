@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ficha de Personagem • Ana Gabriele</title>
+  <link rel="icon" type="image/png" href="img/siteico.png" />
+  <link rel="preconnect" href="https://fonts.google.com/specimen/Space+Grotesk?preview.script=Latn" />
+
+ <link rel="stylesheet" href="css/style.css.css" />
+</head>
+<body>
+  <nav class="atalhos-topo" aria-label="Atalhos da página">
+    <a href="#secaoHistoria" class="btn-atalho">📖 História</a>
+    <a href="#secaoCriadora" class="btn-atalho">✨ Sobre a Criadora</a>
+  </nav>
+
+  <main class="ficha" id="topoFicha">
+    <header class="topo">
+      <div class="avatar" id="avatar">✨</div>
+      <div>
+        <h1 class="nome" id="nomePersonagem">Ana Gabriele</h1>
+        <p class="subtitulo" id="classePersonagem">Classe: Aprendiz de Código • Lv. 2 (2º Semestre)</p>
+      </div>
+    </header>
+
+    <p class="bio" id="bioPersonagem">
+      Explorando lógica, interfaces e novas ideias um passo de cada vez.
+    </p>
+   
+    <nav class="modos" aria-label="Modos da ficha">
+      <button class="btn-modo ativo" data-modo="estudante">Modo Estudante</button>
+      <button class="btn-modo" data-modo="projetos">Modo Projetos</button>
+      <button class="btn-modo" data-modo="hobbies">Modo Hobbies</button>
+    </nav>
+
+    <section class="status-lista" id="listaAtributos"></section>
+    <hr class="divisor" /> 
+    <hr class="divisor" /> 
+    
+    <nav class="atalhos-topo" aria-label="Atalhos da página">
+    <a href="#topoFicha" class="btn-atalho">📋 Ficha</a>
+    <a href="#secaoHistoria" class="btn-atalho">📖 História</a>
+    <a href="#secaoCriadora" class="btn-atalho">✨ Sobre a Criadora</a>
+  </nav>
+
+    <section class="inventario-secao" aria-label="Inventário e ferramentas">
+      <h2 class="titulo-secao">Inventário</h2>
+      <ul class="inventario-lista" id="listaInventario"></ul>
+    </section> 
+    
+    <section class="historia-secao" id="secaoHistoria" aria-label="História da personagem">
+      <h2 class="titulo-secao" id="tituloHistoria">História da Personagem</h2>
+      <div class="historia-corpo" id="textoHistoria"></div>
+    </section> 
+     <hr class="divisor" />
+
+    <section class="criadora-secao" id="secaoCriadora" aria-label="Sobre a Criadora do site">
+      <h2 class="titulo-secao">Sobre a Criadora</h2>
+
+      <div class="criadora-card">
+        <div class="criadora-topo">
+          <img
+            src="img/icon.png"
+            alt="Ilustração da personagem Ana Gabriele"
+            class="foto-personagem-mini"
+          />
+
+          <img
+            src="img/ana.jpeg"
+            alt="Foto de Ana Gabriele, criadora do site"
+            class="foto-criadora"
+          />
+        </div>
+
+        <div class="criadora-texto-centro">
+          <p>
+            Oi! Eu sou a <strong>Ana Gabriele</strong>, estudante de Ciência da Computação e criadora desta ficha interativa.
+          </p>
+          <p>
+            Construí este projeto com HTML, CSS e JavaScript como forma de um trabalho final academico, trazendo mais sobre mim mas também</strong>,com um estilo portifolio que possa contribuir para meu crescimento profissional e pessoal.</strong> Espero que você tenha gostado de conhecer um pouco mais sobre mim e que tenha gostado deste site.😊
+          </p>
+        </div>
+
+        <div class="criadora-rodape">
+          <a href="https://github.com/AnaGabrieleAlmeida" target="_blank" rel="noopener noreferrer" class="link-rodape">
+            GitHub
+          </a>
+          <span class="assinatura-rodape">Ana Gabriele Ricarte de Almeida • 2026</span>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <script src="js/script.js.js"></script>
+</body>
+</html>
